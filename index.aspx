@@ -1,588 +1,702 @@
-﻿<%@ Page Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="index.aspx.cs" Inherits="index" %>
+<%@ Page Title="Nisha Welfare Society | Nasha Mukti Kendra &amp; Recovery Support" Language="C#"
+    MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="index.aspx.cs" Inherits="IndexPage" %>
 
-<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="Server">
+    <asp:Content ID="HeadContent" ContentPlaceHolderID="head" runat="server">
+        <meta name="description"
+            content="Nisha Welfare Society is a Nasha Mukti Kendra and de-addiction awareness organization helping individuals overcome substance addiction and build a healthier, addiction-free life." />
+    </asp:Content>
 
-    <!-- Carousel Start -->
-    <div id="carousel" class="carousel slide" data-ride="carousel">
-        <ol class="carousel-indicators">
-            <li data-target="#carousel" data-slide-to="0" class="active"></li>
-            <li data-target="#carousel" data-slide-to="1"></li>
-            <li data-target="#carousel" data-slide-to="2"></li>
-        </ol>
-        <div class="carousel-inner">
-            
-            <div class="carousel-item active">
-                <img src="img/carousel-1.webp"  width="1600" height="703" loading="eager" decoding="async" alt="Wedding Event" fetchpriority=high>
-                <div class="carousel-caption">
-                    <p class="animated fadeInRight">Where Royal Event</p>
-                    <h1 class="animated fadeInLeft">Become Timeless Memories</h1>
-                    <a class="btn animated fadeInUp" href="tel:9889999285">Get A Quote</a>
+    <asp:Content ID="BodyContent" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+
+        <!-- =========================================================================
+             1. HERO SECTION — HOPE, RECOVERY & FRESH BEGINNING
+             ========================================================================= -->
+        <section class="hero-slider-section">
+            <div id="heroBannerCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000"
+                data-bs-pause="false">
+                <div class="carousel-indicators hero-carousel-indicators">
+                    <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Recovery Support"></button>
+                    <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide-to="1"
+                        aria-label="Family Support"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="hero-slide"
+                            style="background-image: url('images/hero-banner-main.jpg'); background-position: center 20%;">
+                            <div class="hero-scrim-left" aria-hidden="true"></div>
+                            <div class="container position-relative" style="z-index: 2;">
+                                <div class="row align-items-center">
+                                    <div class="col-lg-7">
+                                        <div class="hero-pill-badge mb-3">
+                                            <i class="bi bi-heart-pulse-fill"></i> Nisha Welfare Society &bull; Nasha
+                                            Mukti Kendra
+                                        </div>
+                                        <h1 class="hero-slide-title">
+                                            A Step Towards a <br />
+                                            <span class="hero-text-accent font-serif">Healthier, Addiction-Free
+                                                Life</span>
+                                        </h1>
+                                        <p class="hero-slide-desc">
+                                            Nisha Welfare Society works towards helping individuals overcome substance
+                                            addiction, understand the importance of a healthy lifestyle and move towards
+                                            a positive and responsible life.
+                                        </p>
+                                        <div class="d-flex flex-wrap gap-3 align-items-center">
+                                            <a href="Contact.aspx" class="btn-nisha-accent">
+                                                <i class="bi bi-telephone-heart-fill"></i>
+                                                <span>Get Help</span>
+                                            </a>
+                                            <a href="Contact.aspx" class="btn-nisha-outline-white">
+                                                <span>Contact Us</span>
+                                                <i class="bi bi-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="hero-slide"
+                            style="background-image: url('images/hero-banner-2.jpg'); background-position: center center;">
+                            <div class="hero-scrim-left" aria-hidden="true"></div>
+                            <div class="container position-relative" style="z-index: 2;">
+                                <div class="row align-items-center">
+                                    <div class="col-lg-7">
+                                        <div class="hero-pill-badge mb-3">
+                                            <i class="bi bi-people-fill"></i> Care, Guidance &amp; Family Support
+                                        </div>
+                                        <h1 class="hero-slide-title">
+                                            Hope, Dignity &amp; <br />
+                                            <span class="hero-text-accent font-serif">A Fresh Beginning.</span>
+                                        </h1>
+                                        <p class="hero-slide-desc">
+                                            A calm, respectful, and supportive environment where individuals and
+                                            families receive awareness, daily routine guidance, and encouragement on the
+                                            recovery journey.
+                                        </p>
+                                        <div class="d-flex flex-wrap gap-3 align-items-center">
+                                            <a href="Contact.aspx" class="btn-nisha-accent">
+                                                <i class="bi bi-telephone-heart-fill"></i>
+                                                <span>Get Help</span>
+                                            </a>
+                                            <a href="RecoverySupport.aspx" class="btn-nisha-outline-white">
+                                                <span>Recovery &amp; Support</span>
+                                                <i class="bi bi-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <div class="carousel-item">
-                <img src="img/carousel-2.webp" alt="Wedding Event" width="1600" height="703" loading="lazy" decoding="async" fetchpriority=high>
-                <div class="carousel-caption">
-                    <p class="animated fadeInRight">Every Love Story</p>
-                    <h1 class="animated fadeInLeft">Deserves a Grand Celebration</h1>
-                    <a class="btn animated fadeInUp" href="tel:9889999285">Get A Quote</a>
-                </div>
-            </div>
-
-            <div class="carousel-item">
-                <img src="img/carousel-3.webp" alt="Wedding Event" width="1600" height="703" loading="lazy" decoding="async" fetchpriority=high>
-                <div class="carousel-caption">
-                    <p class="animated fadeInRight">Turning Beautiful</p>
-                    <h1 class="animated fadeInLeft">Moments into Lifetime Memories</h1>
-                    <a class="btn animated fadeInUp" href="tel:9889999285">Get A Quote</a>
-                </div>
-            </div>
-        </div>
-
-        <a class="carousel-control-prev" href="#carousel" role="button" data-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="sr-only">Previous</span>
-        </a>
-        <a class="carousel-control-next" href="#carousel" role="button" data-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="sr-only">Next</span>
-        </a>
-    </div>
-    <!-- Carousel End -->
-
-    <!-- Feature Start-->
-    <div class="feature wow fadeInUp" data-wow-delay="0.1s">
-        <div class="container-fluid">
-            <div class="row align-items-center">
-                <div class="col-lg-4 col-md-12">
-                    <div class="feature-item">
-                        <div class="feature-icon">
-                            <i class="flaticon-worker"></i>
-                        </div>
-                        <div class="feature-text">
-                            <h3>Expert Worker</h3>
-                            <p>Skilled professionals ensuring seamless event planning and premium execution every time.</p>
+        <!-- =========================================================================
+             2. HOME — INTRODUCTION SECTION
+             ========================================================================= -->
+        <section class="section-padding bg-white">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 animate-fade-up">
+                        <div class="position-relative pe-lg-3">
+                            <img src="images/intro-indian-support.jpg"
+                                alt="Supportive Indian community and family guidance at Nisha Welfare Society"
+                                class="rounded-4 shadow-lg w-100 object-fit-cover home-intro-img" />
                         </div>
                     </div>
-                </div>
-                <div class="col-lg-4 col-md-12">
-                    <div class="feature-item">
-                        <div class="feature-icon">
-                            <i class="flaticon-building"></i>
-                        </div>
-                        <div class="feature-text">
-                            <h3>Quality Work</h3>
-                            <p>Committed to superior quality and flawless execution in every event we create.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-12">
-                    <div class="feature-item">
-                        <div class="feature-icon">
-                            <i class="flaticon-call"></i>
-                        </div>
-                        <div class="feature-text">
-                            <h3>Trusted Partner</h3>
-                            <p>Reliable event experts dedicated to creating beautiful moments with complete trust.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Feature End-->
 
-    
-
-    <!-- About Start -->
-    <div class="about wow fadeInUp" data-wow-delay="0.1s">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-5 col-md-6">
-                    <div class="about-img">
-                        <img src="img/about.webp" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                    </div>
-                </div>
-                <div class="col-lg-7 col-md-6">
-                    <div class="section-header text-left">
-                        <p>Welcome to Happy Event Group and Wedding Planner</p>
-                        <h2>20 Years Experience</h2>
-                    </div>
-                    <div class="about-text">
-                        <p>
-                            Has been transforming dreams into extraordinary celebrations with creativity, elegance, and flawless execution. We specialize in designing luxurious weddings, grand receptions, corporate events, birthdays, anniversaries, and all types of special occasions that leave lasting memories.
+                    <div class="col-lg-6 animate-fade-up delay-1">
+                        <div class="badge-nisha-pill">Welcome to Nisha Welfare Society</div>
+                        <h2 class="section-title mb-4">
+                            Helping People Move Towards a <span class="text-success">Better Life</span>
+                        </h2>
+                        <p class="lead">
+                            Nisha Welfare Society provides a supportive, respectful, and calm environment where
+                            individuals can learn about the harmful effects of substance abuse, develop healthier daily
+                            habits, and receive steady guidance during their recovery journey.
                         </p>
                         <p>
-                            Our experienced team takes care of every detail—from stunning venue decoration and theme planning to lighting, entertainment, catering, and event coordination—ensuring a seamless and stress-free experience. With a passion for perfection and a commitment to quality, we create personalized events that reflect your unique style and vision.
+                            Whether you are seeking support for yourself or looking for trusted guidance for a loved
+                            one, we stand with families through awareness, positive routine-building, and compassionate
+                            encouragement.
                         </p>
-                        <a class="btn" href="about.aspx">Learn More</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- About End -->
 
-    <!-- Service Start -->
-    <div class="service">
-        <div class="container">
-            <div class="section-header text-center">
-                <p>Our Services</p>
-                <h2>We Provide Services</h2>
-            </div>
-            <div class="row">
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="service-item">
-                        <div class="service-img">
-                            <img src="img/service-1.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                            <div class="service-overlay">
-                                <p>
-                                    Spectacular stage shows featuring captivating performances that create unforgettable entertainment for every special celebration.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="service-text">
-                            <h3>Stage Show</h3>
-                            <a class="btn" href="img/service-1.jpg"  data-lightbox="service">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-                    <div class="service-item">
-                        <div class="service-img">
-                            <img src="img/service-2.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                            <div class="service-overlay">
-                                <p>
-                                    Soulful live singing performances creating unforgettable moments with melodious music for every special celebration.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="service-text">
-                            <h3>Live Singing</h3>
-                            <a class="btn" href="img/service-2.jpg" data-lightbox="service">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item">
-                        <div class="service-img">
-                            <img src="img/service-3.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                            <div class="service-overlay">
-                                <p>
-                                    Energetic Western Dance Troupe delivering vibrant performances that captivate every audience and celebration.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="service-text">
-                            <h3>Western Dance Troupe Rock band</h3>
-                            <a class="btn" href="img/service-3.jpg" data-lightbox="service">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
-                    <div class="service-item">
-                        <div class="service-img">
-                            <img src="img/service-4.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                            <div class="service-overlay">
-                                <p>
-                                    Transform your wedding vows into an unforgettable experience with our Musical Phera concept.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="service-text">
-                            <h3>Musical Phera</h3>
-                            <a class="btn" href="img/service-4.jpg" data-lightbox="service">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="service-item">
-                        <div class="service-img">
-                            <img src="img/jaimala.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                            <div class="service-overlay">
-                                <p>
-                                    Celebrate the most magical moment of your wedding with a breathtaking Jaimala Theme designed to create unforgettable memories.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="service-text">
-                            <h3>Jaimala Theme</h3>
-                            <a class="btn" href="img/jaimala.jpg" data-lightbox="service">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.6s">
-                    <div class="service-item">
-                        <div class="service-img">
-                            <img src="img/service-6.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                            <div class="service-overlay">
-                                <p>
-                                    Experience mesmerizing Russian Belly Dance performances with professional artists, creating unforgettable entertainment for your special events.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="service-text">
-                            <h3>Russian Belly Artist</h3>
-                            <a class="btn" href="img/service-6.jpg"  data-lightbox="service">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-                    <div class="service-item">
-                        <div class="service-img">
-                            <img src="img/bride.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                            <div class="service-overlay">
-                                <p>
-                                    We specialize in designing elegant and breathtaking bridal entrances featuring floral chadars, live music, cold pyrotechnics, LED effects, flower showers, smoke effects, and beautifully themed décor.                               
-                                </p>
-                            </div>
-                        </div>
-                        <div class="service-text">
-                            <h3>Bride Entry</h3>
-                            <a class="btn" href="img/bride.jpg" data-lightbox="service">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item">
-                        <div class="service-img">
-                            <img src="img/groom.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                            <div class="service-overlay">
-                                <p>
-                                    Make the groom's arrival a grand and unforgettable spectacle with a Royal Groom Entry by Happy Event Group.                               
-                                </p>
-                            </div>
-                        </div>
-                        <div class="service-text">
-                            <h3>Groom Entry</h3>
-                            <a class="btn" href="img/groom.jpg" data-lightbox="service">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
-                    <div class="service-item">
-                        <div class="service-img">
-                            <img src="img/sangeet.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                            <div class="service-overlay">
-                                <p>
-                                    Celebrate the joy of music, dance, and togetherness with an unforgettable Sangeet Night organized by Happy Event Group.                               
-                                </p>
-                            </div>
-                        </div>
-                        <div class="service-text">
-                            <h3>Sangeet Night</h3>
-                            <a class="btn" href="img/sangeet.jpg" data-lightbox="service">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="service-item">
-                        <div class="service-img">
-                            <img src="img/haldi.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                            <div class="service-overlay">
-                                <p>
-                                    We create a fun-filled and colorful experience featuring lively music, energetic dance performances, dhol beats, floral décor, vibrant props, flower showers, confetti, and interactive entertainment.                               
-                                </p>
-                            </div>
-                        </div>
-                        <div class="service-text">
-                            <h3>Haldi Carnival</h3>
-                            <a class="btn" href="img/haldi.jpg" data-lightbox="service">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.6s">
-                    <div class="service-item">
-                        <div class="service-img">
-                            <img src="img/gdance.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                            <div class="service-overlay">
-                                <p>
-                                    Make your celebration unforgettable with energetic and professionally choreographed Group Dance performances by Happy Event Group.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="service-text">
-                            <h3>Group Dance</h3>
-                            <a class="btn" href="img/gdance.jpg" data-lightbox="service">+</a>
+                        <div class="mt-4 d-flex flex-wrap gap-3">
+                            <a href="About.aspx" class="btn-nisha-outline">
+                                <span>Know More About Us</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                            <a href="Contact.aspx" class="btn-nisha-primary">
+                                <i class="bi bi-telephone-fill"></i>
+                                <span>Get Help</span>
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
-    <!-- Service End -->
+        </section>
 
-    <!-- Video Start -->
-    <div class="video wow fadeIn" data-wow-delay="0.1s">
-        <div class="container">
-            <button type="button" class="btn-play" data-toggle="modal" data-src="https://www.youtube.com/embed/xJeDFwAE9hQ?si=AuMrJCzTGvMH_pke" data-target="#videoModal">
-                <span></span>
-            </button>
-        </div>
-    </div>
-
-    <div class="modal fade" id="videoModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-            <div class="modal-content">
-                <div class="modal-body">
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                        <span aria-hidden="true">&times;</span>
-                    </button>
-                    <!-- 16:9 aspect ratio -->
-                    <div class="embed-responsive embed-responsive-16by9">
-                        <iframe class="embed-responsive-item" src="" id="video" allowscriptaccess="always" allow="autoplay"></iframe>
-                    </div>
+        <!-- =========================================================================
+             2B. CARE & SUPPORT PROGRAMS (WITH REAL CENTER VISUALS)
+             ========================================================================= -->
+        <section class="section-padding bg-cream border-top">
+            <div class="container">
+                <div class="section-header text-center animate-fade-up">
+                    <div class="badge-nisha-pill">Care &amp; Rehabilitation</div>
+                    <h2 class="section-title">De-Addiction &amp; Recovery Programs</h2>
+                    <p class="section-subtitle">
+                        Structured, medically supervised, and compassionate care tailored to help individuals overcome
+                        substance dependency in a safe, supportive environment.
+                    </p>
                 </div>
-            </div>
-        </div>
-    </div>
-    <!-- Video End -->
 
-    <!-- FAQs Start -->
-    <div class="faqs">
-        <div class="container">
-            <div class="section-header text-center">
-                <p>Frequently Asked Question</p>
-                <h2>You May Ask</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-6">
-                    <div id="accordion-1">
-                        <div class="card wow fadeInLeft" data-wow-delay="0.1s">
-                            <div class="card-header">
-                                <a class="card-link collapsed" data-toggle="collapse" href="#collapseOne">What services does we provide in Gorakhpur?
-                                </a>
-                            </div>
-                            <div id="collapseOne" class="collapse" data-parent="#accordion-1">
-                                <div class="card-body">
-                                    Happy Event Group offers complete event management services including wedding planning, birthday parties, corporate events, anniversary celebrations, stage decoration, live singers, DJ, celebrity artist management, bridal & groom entry, belly dancers, Western dance troupe, rock band, photography, videography, catering, and more.
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6 animate-fade-up">
+                        <div class="prog-3d-wrap">
+                            <div class="prog-3d-card" tabindex="0">
+                                <div class="prog-3d-face prog-3d-front">
+                                    <div class="prog-3d-img-wrap">
+                                        <img src="images/prog-alcohol-drug-care.jpg"
+                                            alt="Alcohol and Drug Care consultation" />
+                                        <span class="nisha-card-badge">01 &bull; Care</span>
+                                    </div>
+                                    <div class="prog-3d-front-body">
+                                        <h5 class="fw-bold mb-1">Alcohol &amp; Drug Care</h5>
+                                        <span class="value-3d-hint mt-1">Hover / Tap <i
+                                                class="bi bi-arrow-repeat"></i></span>
+                                    </div>
                                 </div>
-                            </div>
-                        </div>
-                        <div class="card wow fadeInLeft" data-wow-delay="0.2s">
-                            <div class="card-header">
-                                <a class="card-link collapsed" data-toggle="collapse" href="#collapseTwo">Do you provide complete wedding planning services?
-                                </a>
-                            </div>
-                            <div id="collapseTwo" class="collapse" data-parent="#accordion-1">
-                                <div class="card-body">
-                                    Yes. We provide end-to-end wedding planning, including venue decoration, stage setup, bridal & groom entry, entertainment, catering, lighting, sound, photography, and event coordination to make your wedding memorable.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="card wow fadeInLeft" data-wow-delay="0.3s">
-                            <div class="card-header">
-                                <a class="card-link collapsed" data-toggle="collapse" href="#collapseThree">Do you arrange live singers and bands for events?
-                                </a>
-                            </div>
-                            <div id="collapseThree" class="collapse" data-parent="#accordion-1">
-                                <div class="card-body">
-                                    Yes. We provide professional live singers, rock bands, Sufi bands, instrumental performances, DJs, and live music for weddings, receptions, corporate events, and private parties.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="card wow fadeInLeft" data-wow-delay="0.4s">
-                            <div class="card-header">
-                                <a class="card-link collapsed" data-toggle="collapse" href="#collapseFour">Can I book celebrity artists through Happy Event Group?
-                                </a>
-                            </div>
-                            <div id="collapseFour" class="collapse" data-parent="#accordion-1">
-                                <div class="card-body">
-                                    Yes. We offer celebrity artist management services and can arrange Bollywood singers, comedians, anchors, dancers, and other performers for weddings, corporate events, and special occasions.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="card wow fadeInLeft" data-wow-delay="0.5s">
-                            <div class="card-header">
-                                <a class="card-link collapsed" data-toggle="collapse" href="#collapseFive">Which areas do you serve?
-                                </a>
-                            </div>
-                            <div id="collapseFive" class="collapse" data-parent="#accordion-1">
-                                <div class="card-body">
-                                    Happy Event Group is based in Gorakhpur and provides event management services across Uttar Pradesh and nearby cities, including Lucknow, Varanasi, Deoria, Kushinagar, Maharajganj, Basti, and other locations.
+                                <div class="prog-3d-face prog-3d-back">
+                                    <h5 class="fw-bold text-white mb-2">Alcohol &amp; Drug Care</h5>
+                                    <p class="mb-3">
+                                        Holistic physical, mental, and emotional recovery for alcohol, narcotics,
+                                        heroin, cocaine, and tobacco dependency &mdash; combining medical detox,
+                                        counseling, and relapse prevention.
+                                    </p>
+                                    <a href="RecoverySupport.aspx"
+                                        class="btn btn-sm btn-light rounded-pill px-3 fw-bold text-primary">Learn
+                                        More</a>
                                 </div>
                             </div>
                         </div>
                     </div>
-                </div>
-                <div class="col-md-6">
-                    <div id="accordion-2">
-                        <div class="card wow fadeInRight" data-wow-delay="0.1s">
-                            <div class="card-header">
-                                <a class="card-link collapsed" data-toggle="collapse" href="#collapseSix">Do you provide customized event decoration?
-                                </a>
-                            </div>
-                            <div id="collapseSix" class="collapse" data-parent="#accordion-2">
-                                <div class="card-body">
-                                    Yes. We design customized themes for weddings, engagements, birthdays, baby showers, corporate events, and social gatherings according to your budget and preferences.
+
+                    <div class="col-lg-3 col-md-6 animate-fade-up delay-1">
+                        <div class="prog-3d-wrap">
+                            <div class="prog-3d-card" tabindex="0">
+                                <div class="prog-3d-face prog-3d-front">
+                                    <div class="prog-3d-img-wrap">
+                                        <img src="images/prog-supervised-detox.jpg"
+                                            alt="Medically Supervised Detox and nursing care" />
+                                        <span class="nisha-card-badge">02 &bull; Detox</span>
+                                    </div>
+                                    <div class="prog-3d-front-body">
+                                        <h5 class="fw-bold mb-1">Supervised Detox</h5>
+                                        <span class="value-3d-hint mt-1">Hover / Tap <i
+                                                class="bi bi-arrow-repeat"></i></span>
+                                    </div>
+                                </div>
+                                <div class="prog-3d-face prog-3d-back">
+                                    <h5 class="fw-bold text-white mb-2">Supervised Detox</h5>
+                                    <p class="mb-3">
+                                        24/7 medically supervised detoxification and caring nursing observation to
+                                        manage withdrawal symptoms safely and stabilize physical health.
+                                    </p>
+                                    <a href="RecoverySupport.aspx"
+                                        class="btn btn-sm btn-light rounded-pill px-3 fw-bold text-primary">Learn
+                                        More</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="card wow fadeInRight" data-wow-delay="0.2s">
-                            <div class="card-header">
-                                <a class="card-link collapsed" data-toggle="collapse" href="#collapseSeven">How much does event management cost in Gorakhpur?
-                                </a>
-                            </div>
-                            <div id="collapseSeven" class="collapse" data-parent="#accordion-2">
-                                <div class="card-body">
-                                    The cost depends on the type of event, venue, guest count, decoration, entertainment, and additional services. We offer affordable packages as well as premium customized event solutions.
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 animate-fade-up delay-2">
+                        <div class="prog-3d-wrap">
+                            <div class="prog-3d-card" tabindex="0">
+                                <div class="prog-3d-face prog-3d-front">
+                                    <div class="prog-3d-img-wrap">
+                                        <img src="images/counseling-team.jpg"
+                                            alt="Counseling and Therapy team session" />
+                                        <span class="nisha-card-badge">03 &bull; Counseling</span>
+                                    </div>
+                                    <div class="prog-3d-front-body">
+                                        <h5 class="fw-bold mb-1">Counseling &amp; Therapy</h5>
+                                        <span class="value-3d-hint mt-1">Hover / Tap <i
+                                                class="bi bi-arrow-repeat"></i></span>
+                                    </div>
+                                </div>
+                                <div class="prog-3d-face prog-3d-back">
+                                    <h5 class="fw-bold text-white mb-2">Counseling &amp; Therapy</h5>
+                                    <p class="mb-3">
+                                        One-on-one psychological counseling, behavioral therapy, dual diagnosis support,
+                                        and family sessions to address triggers and rebuild trust.
+                                    </p>
+                                    <a href="Activities.aspx"
+                                        class="btn btn-sm btn-light rounded-pill px-3 fw-bold text-primary">Learn
+                                        More</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="card wow fadeInRight" data-wow-delay="0.3s">
-                            <div class="card-header">
-                                <a class="card-link collapsed" data-toggle="collapse" href="#collapseEight">How early should I book Happy Event Group?
-                                </a>
-                            </div>
-                            <div id="collapseEight" class="collapse" data-parent="#accordion-2">
-                                <div class="card-body">
-                                    We recommend booking at least 1–3 months in advance for weddings and large events. However, we also accommodate last-minute bookings based on availability.
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 animate-fade-up delay-3">
+                        <div class="prog-3d-wrap">
+                            <div class="prog-3d-card" tabindex="0">
+                                <div class="prog-3d-face prog-3d-front">
+                                    <div class="prog-3d-img-wrap">
+                                        <img src="images/img2.jpg"
+                                            alt="Residential yoga, meditation and aftercare" />
+                                        <span class="nisha-card-badge">04 &bull; Aftercare</span>
+                                    </div>
+                                    <div class="prog-3d-front-body">
+                                        <h5 class="fw-bold mb-1">Residential &amp; Aftercare</h5>
+                                        <span class="value-3d-hint mt-1">Hover / Tap <i
+                                                class="bi bi-arrow-repeat"></i></span>
+                                    </div>
                                 </div>
-                            </div>
-                        </div>
-                        <div class="card wow fadeInRight" data-wow-delay="0.4s">
-                            <div class="card-header">
-                                <a class="card-link collapsed" data-toggle="collapse" href="#collapseNine">Why should I choose Happy Event Group?
-                                </a>
-                            </div>
-                            <div id="collapseNine" class="collapse" data-parent="#accordion-2">
-                                <div class="card-body">
-                                    With years of experience, a professional team, creative event planning, quality decoration, reliable vendors, and excellent customer service, Happy Event Group ensures every event is well-organized and memorable.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="card wow fadeInRight" data-wow-delay="0.5s">
-                            <div class="card-header">
-                                <a class="card-link collapsed" data-toggle="collapse" href="#collapseTen">How can I contact Happy Event Group for booking?
-                                </a>
-                            </div>
-                            <div id="collapseTen" class="collapse" data-parent="#accordion-2">
-                                <div class="card-body">
-                                    You can contact Happy Event Group by phone, WhatsApp, social media, or through the contact form on our website. Our team will discuss your requirements and provide a customized quotation for your event.
+                                <div class="prog-3d-face prog-3d-back">
+                                    <h5 class="fw-bold text-white mb-2">Residential &amp; Aftercare</h5>
+                                    <p class="mb-3">
+                                        Peaceful furnished campus, nutritious meals, daily yoga &amp; meditation, and
+                                        structured 30/60/90-day programs with ongoing aftercare support.
+                                    </p>
+                                    <a href="RecoverySupport.aspx"
+                                        class="btn btn-sm btn-light rounded-pill px-3 fw-bold text-primary">Learn
+                                        More</a>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
-    <!-- FAQs End -->
+        </section>
 
-    <!-- Testimonial Start -->
-    <div class="testimonial wow fadeIn" data-wow-delay="0.1s">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="testimonial-slider-nav">
-                        <div class="slider-nav">
-                            <img src="img/ap.png" alt="Happy Event Group & Wedding Managment">
+        <!-- =========================================================================
+             3. OUR APPROACH — IMAGE + 5-STEP VERTICAL FLOW (CARD-FREE CLEAN LAYOUT)
+             ========================================================================= -->
+        <section class="section-padding bg-white approach-home-section">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-5 animate-fade-up">
+                        <div class="approach-home-img-wrap position-relative">
+                            <img src="images/img2.jpg"
+                                alt="Yoga, discipline, and healthy recovery lifestyle"
+                                class="rounded-4 shadow-lg w-100 object-fit-cover home-intro-img" />
+                            <div class="approach-home-float-badge">
+                                <span class="approach-float-icon"><i class="bi bi-heart-pulse-fill"></i></span>
+                                <div>
+                                    <div class="fw-bold text-dark small lh-sm">5-Step Guided Care</div>
+                                    <div class="text-muted" style="font-size: 0.75rem;">Compassionate &amp; Structured</div>
+                                </div>
+                            </div>
                         </div>
-                        <div class="slider-nav">
-                            <img src="img/rahul.png" alt="Happy Event Group & Wedding Managment">
+                    </div>
+
+                    <div class="col-lg-7 animate-fade-up delay-1">
+                        <div class="badge-nisha-pill">Our Approach</div>
+                        <h2 class="section-title mb-2">How We Support Every Step Forward</h2>
+                        <p class="text-muted mb-4">
+                            A structured, respectful, step-by-step approach focused on awareness, healthy routines, and
+                            ongoing encouragement.
+                        </p>
+
+                        <div class="approach-timeline">
+                            <div class="approach-timeline-item">
+                                <span class="approach-step-circle">01</span>
+                                <div class="approach-step-body">
+                                    <h6 class="fw-bold mb-1">Understanding</h6>
+                                    <p class="small text-muted mb-0">Help individuals understand addiction and its
+                                        impact on physical, mental, social, and family life.</p>
+                                </div>
+                            </div>
+                            <div class="approach-timeline-item">
+                                <span class="approach-step-circle">02</span>
+                                <div class="approach-step-body">
+                                    <h6 class="fw-bold mb-1">Guidance</h6>
+                                    <p class="small text-muted mb-0">Provide guidance and a supportive environment to
+                                        help individuals understand healthier choices.</p>
+                                </div>
+                            </div>
+                            <div class="approach-timeline-item">
+                                <span class="approach-step-circle">03</span>
+                                <div class="approach-step-body">
+                                    <h6 class="fw-bold mb-1">Healthy Routine</h6>
+                                    <p class="small text-muted mb-0">Encourage discipline, healthy daily routines, and
+                                        constructive positive activities.</p>
+                                </div>
+                            </div>
+                            <div class="approach-timeline-item">
+                                <span class="approach-step-circle">04</span>
+                                <div class="approach-step-body">
+                                    <h6 class="fw-bold mb-1">Learning &amp; Awareness</h6>
+                                    <p class="small text-muted mb-0">Help individuals learn about the harmful effects of
+                                        substance abuse and staying away from addictive substances.</p>
+                                </div>
+                            </div>
+                            <div class="approach-timeline-item">
+                                <span class="approach-step-circle">05</span>
+                                <div class="approach-step-body">
+                                    <h6 class="fw-bold mb-1">Recovery Support</h6>
+                                    <p class="small text-muted mb-0">Provide continued encouragement and support as
+                                        individuals work towards maintaining an addiction-free lifestyle.</p>
+                                </div>
+                            </div>
                         </div>
-                        <div class="slider-nav">
-                            <img src="img/neha.png" alt="Happy Event Group & Wedding Managment">
-                        </div>
-                        <div class="slider-nav">
-                            <img src="img/aman.png" alt="Happy Event Group & Wedding Managment">
-                        </div>
-                        <div class="slider-nav">
-                            <img src="img/pooja.png" alt="Happy Event Group & Wedding Managment">
-                        </div>
-                        <div class="slider-nav">
-                            <img src="img/saurabh.png" alt="Happy Event Group & Wedding Managment">
-                        </div>
-                        <div class="slider-nav">
-                            <img src="img/deepak.png" alt="Happy Event Group & Wedding Managment">
-                        </div>
-                        <div class="slider-nav">
-                            <img src="img/sa.png" alt="Happy Event Group & Wedding Managment">
+
+                        <div class="mt-4">
+                            <a href="Approach.aspx" class="btn-nisha-outline">
+                                <span>Explore Our Approach</span>
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="row">
-                <div class="col-12">
-                    <div class="testimonial-slider">
-                        <div class="slider-item">
-                            <h3>Ankit & Priya</h3>
-                            <p>Happy Event Group made our wedding absolutely magical. The decoration, music, and event coordination were flawless. Every guest appreciated the arrangements. Highly recommended</p>
+        </section>
+
+        <!-- =========================================================================
+             4. AWARENESS SECTION — SAY NO TO SUBSTANCE ABUSE
+             ========================================================================= -->
+        <section id="awareness" class="awareness-section">
+            <div class="container position-relative" style="z-index: 2;">
+                <div class="text-center mb-5 animate-fade-up">
+                    <div class="badge-nisha-pill white-tag">Awareness &amp; Education</div>
+                    <h2 class="display-5 fw-bold text-white mb-2">Say No to <span class="font-serif"
+                            style="color: #ffffff;">Substance Abuse</span></h2>
+                    <p class="awareness-subtitle mx-auto">
+                        Understanding how substance abuse affects everyday life helps individuals and families make
+                        informed, positive choices toward wellbeing.
+                    </p>
+                </div>
+
+                <div class="row g-3 justify-content-center">
+                    <div class="col-lg-6 animate-fade-up">
+                        <div class="awareness-list-item">
+                            <div class="awareness-list-icon"><i class="bi bi-heart-pulse-fill"></i></div>
+                            <div>
+                                <h5>Health</h5>
+                                <p>Gradually weakens physical strength, sleep quality, immunity, and mental peace.</p>
+                            </div>
                         </div>
-                        <div class="slider-item">
-                            <h3>Rahul Singh</h3>
-                            <p>Their team is professional, creative, and very cooperative. They handled our corporate event perfectly and ensured everything went smoothly from start to finish.</p>
+                    </div>
+                    <div class="col-lg-6 animate-fade-up delay-1">
+                        <div class="awareness-list-item">
+                            <div class="awareness-list-icon"><i class="bi bi-house-heart-fill"></i></div>
+                            <div>
+                                <h5>Family</h5>
+                                <p>Creates emotional stress and distance within the household and among loved ones.</p>
+                            </div>
                         </div>
-                        <div class="slider-item">
-                            <h3>Neha Verma</h3>
-                            <p>The bridal entry, stage decoration, and live singer created an unforgettable experience. Thank you, Happy Event Group, for making our special day memorable.</p>
+                    </div>
+                    <div class="col-lg-6 animate-fade-up">
+                        <div class="awareness-list-item">
+                            <div class="awareness-list-icon"><i class="bi bi-briefcase-fill"></i></div>
+                            <div>
+                                <h5>Career</h5>
+                                <p>Reduces focus, consistency, and reliability at work, affecting long-term growth.</p>
+                            </div>
                         </div>
-                        <div class="slider-item">
-                            <h3>Aman Mishra</h3>
-                            <p>Excellent service at a reasonable price. The entire event was beautifully planned and executed. We didn't have to worry about anything.</p>
+                    </div>
+                    <div class="col-lg-6 animate-fade-up delay-1">
+                        <div class="awareness-list-item">
+                            <div class="awareness-list-icon"><i class="bi bi-book-half"></i></div>
+                            <div>
+                                <h5>Education</h5>
+                                <p>Interrupts learning goals, concentration, and academic progress for young people.</p>
+                            </div>
                         </div>
-                        <div class="slider-item">
-                            <h3>Pooja Sharma</h3>
-                            <p>We booked Happy Event Group for our daughter's birthday party, and the decorations and entertainment exceeded our expectations. The kids loved every moment!</p>
+                    </div>
+                    <div class="col-lg-6 animate-fade-up">
+                        <div class="awareness-list-item">
+                            <div class="awareness-list-icon"><i class="bi bi-people-fill"></i></div>
+                            <div>
+                                <h5>Relationships</h5>
+                                <p>Strains trust, communication, and mutual understanding with friends and relatives.</p>
+                            </div>
                         </div>
-                        <div class="slider-item">
-                            <h3>Saurabh Gupta</h3>
-                            <p>From planning to execution, every detail was taken care of with perfection. The staff was friendly, punctual, and highly experienced.</p>
+                    </div>
+                    <div class="col-lg-6 animate-fade-up delay-1">
+                        <div class="awareness-list-item">
+                            <div class="awareness-list-icon"><i class="bi bi-globe2"></i></div>
+                            <div>
+                                <h5>Social Life</h5>
+                                <p>Can lead to social withdrawal and loss of participation in positive community activities.</p>
+                            </div>
                         </div>
-                        <div class="slider-item">
-                            <h3>Deepak Yadav</h3>
-                            <p>Best event management company in Gorakhpur! Their creativity, quality decoration, and customer service are outstanding. We will definitely book them again.</p>
-                        </div>
-                        <div class="slider-item">
-                            <h3>Shweta & Abhishek</h3>
-                            <p>Our engagement ceremony looked like a dream. Beautiful floral decoration, perfect lighting, and amazing event coordination. Thank you!</p>
+                    </div>
+                    <div class="col-lg-8 animate-fade-up">
+                        <div class="awareness-list-item border-bottom-0">
+                            <div class="awareness-list-icon"><i class="bi bi-wallet2"></i></div>
+                            <div>
+                                <h5>Financial Stability</h5>
+                                <p>Increases unnecessary expenses and affects household savings and future security.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
-    <!-- Testimonial End -->
+        </section>
 
-    <!-- Gallery Start -->
-    <div class="blog">
-        <div class="container">
-            <div class="section-header text-center">
-                <p>Photo Gallery</p>
-                <h2>Latest Event</h2>
+        <!-- =========================================================================
+             5. WHY CHOOSE US — TRUSTWORTHY SUPPORT PILLARS
+             ========================================================================= -->
+        <section class="section-padding bg-white">
+            <div class="container">
+                <div class="section-header text-center animate-fade-up">
+                    <div class="badge-nisha-pill">Why Families Trust Us</div>
+                    <h2 class="section-title">Why Choose Nisha Welfare Society</h2>
+                    <p class="section-subtitle">
+                        A calm, respectful space focused on awareness, healthy daily habits, and steady family support.
+                    </p>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    <div class="col-lg-3 col-md-4 col-sm-6 animate-fade-up">
+                        <div class="value-3d-wrap">
+                            <div class="value-3d-card" tabindex="0">
+                                <div class="value-3d-face value-3d-front">
+                                    <div class="value-3d-icon-ring"><i class="bi bi-shield-fill-check"></i></div>
+                                    <h5 class="fw-bold mb-1">Supportive Environment</h5>
+                                    <span class="value-3d-hint">Hover / Tap <i class="bi bi-arrow-repeat"></i></span>
+                                </div>
+                                <div class="value-3d-face value-3d-back">
+                                    <h5 class="fw-bold text-white mb-2">Supportive Environment</h5>
+                                    <p class="mb-0">A safe, welcoming atmosphere where individuals feel understood
+                                        rather than judged.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6 animate-fade-up delay-1">
+                        <div class="value-3d-wrap">
+                            <div class="value-3d-card" tabindex="0">
+                                <div class="value-3d-face value-3d-front">
+                                    <div class="value-3d-icon-ring"><i class="bi bi-sun-fill"></i></div>
+                                    <h5 class="fw-bold mb-1">Positive Daily Activities</h5>
+                                    <span class="value-3d-hint">Hover / Tap <i class="bi bi-arrow-repeat"></i></span>
+                                </div>
+                                <div class="value-3d-face value-3d-back">
+                                    <h5 class="fw-bold text-white mb-2">Positive Daily Activities</h5>
+                                    <p class="mb-0">Structured yoga, meditation, group discussions, and constructive
+                                        daily engagement.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6 animate-fade-up delay-2">
+                        <div class="value-3d-wrap">
+                            <div class="value-3d-card" tabindex="0">
+                                <div class="value-3d-face value-3d-front">
+                                    <div class="value-3d-icon-ring"><i class="bi bi-book-half"></i></div>
+                                    <h5 class="fw-bold mb-1">Awareness &amp; Education</h5>
+                                    <span class="value-3d-hint">Hover / Tap <i class="bi bi-arrow-repeat"></i></span>
+                                </div>
+                                <div class="value-3d-face value-3d-back">
+                                    <h5 class="fw-bold text-white mb-2">Awareness &amp; Education</h5>
+                                    <p class="mb-0">Clear, practical sessions on the effects of substance abuse and
+                                        staying away from triggers.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6 animate-fade-up delay-3">
+                        <div class="value-3d-wrap">
+                            <div class="value-3d-card" tabindex="0">
+                                <div class="value-3d-face value-3d-front">
+                                    <div class="value-3d-icon-ring"><i class="bi bi-compass-fill"></i></div>
+                                    <h5 class="fw-bold mb-1">Personal Guidance</h5>
+                                    <span class="value-3d-hint">Hover / Tap <i class="bi bi-arrow-repeat"></i></span>
+                                </div>
+                                <div class="value-3d-face value-3d-back">
+                                    <h5 class="fw-bold text-white mb-2">Personal Guidance</h5>
+                                    <p class="mb-0">One-on-one encouragement to help individuals build confidence and
+                                        healthy habits.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6 animate-fade-up delay-1">
+                        <div class="value-3d-wrap">
+                            <div class="value-3d-card" tabindex="0">
+                                <div class="value-3d-face value-3d-front">
+                                    <div class="value-3d-icon-ring"><i class="bi bi-activity"></i></div>
+                                    <h5 class="fw-bold mb-1">Healthy Lifestyle Focus</h5>
+                                    <span class="value-3d-hint">Hover / Tap <i class="bi bi-arrow-repeat"></i></span>
+                                </div>
+                                <div class="value-3d-face value-3d-back">
+                                    <h5 class="fw-bold text-white mb-2">Healthy Lifestyle Focus</h5>
+                                    <p class="mb-0">Emphasis on discipline, sleep, nutrition, physical exercise, and
+                                        positive routines.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6 animate-fade-up delay-2">
+                        <div class="value-3d-wrap">
+                            <div class="value-3d-card" tabindex="0">
+                                <div class="value-3d-face value-3d-front">
+                                    <div class="value-3d-icon-ring"><i class="bi bi-people-fill"></i></div>
+                                    <h5 class="fw-bold mb-1">Family Involvement</h5>
+                                    <span class="value-3d-hint">Hover / Tap <i class="bi bi-arrow-repeat"></i></span>
+                                </div>
+                                <div class="value-3d-face value-3d-back">
+                                    <h5 class="fw-bold text-white mb-2">Family Involvement</h5>
+                                    <p class="mb-0">Guiding families on how to offer patience, care, and positive
+                                        encouragement at home.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6 animate-fade-up delay-3">
+                        <div class="value-3d-wrap">
+                            <div class="value-3d-card" tabindex="0">
+                                <div class="value-3d-face value-3d-front">
+                                    <div class="value-3d-icon-ring"><i class="bi bi-hand-thumbs-up-fill"></i></div>
+                                    <h5 class="fw-bold mb-1">Respectful Environment</h5>
+                                    <span class="value-3d-hint">Hover / Tap <i class="bi bi-arrow-repeat"></i></span>
+                                </div>
+                                <div class="value-3d-face value-3d-back">
+                                    <h5 class="fw-bold text-white mb-2">Respectful Environment</h5>
+                                    <p class="mb-0">Every individual is treated with dignity, privacy, and genuine human
+                                        respect.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="row">
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-                    <div class="blog-item">
-                        <div class="blog-img">
-                            <img src="img/service-1.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
-                        </div>
-                    </div>
+        </section>
+
+        <!-- =========================================================================
+             6. TESTIMONIALS — VERIFIED PLACEHOLDER ONLY
+             ========================================================================= -->
+        <section class="section-padding bg-cream">
+            <div class="container">
+                <div class="section-header text-center animate-fade-up">
+                    <div class="badge-nisha-pill">Voices of Families</div>
+                    <h2 class="section-title">Verified Testimonials</h2>
+                    <p class="section-subtitle">
+                        Real experiences shared with permission by families and members supported by Nisha Welfare
+                        Society.
+                    </p>
                 </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp">
-                    <div class="blog-item">
-                        <div class="blog-img">
-                            <img src="img/service-2.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
+
+                <div id="successStoriesCarousel" class="carousel slide testimonial-slider-wrap animate-fade-up"
+                    data-bs-ride="carousel" data-bs-interval="4500" data-bs-pause="false">
+                    <div class="carousel-inner">
+                        <!-- Testimonial 1: Sushmita Prajapati -->
+                        <div class="carousel-item active">
+                            <div class="testimonial-slide-card text-center">
+                                <div class="testimonial-quote-icon mb-2"><i class="bi bi-quote"></i></div>
+                                <p class="testimonial-quote-text mb-3">
+                                    &ldquo;Experienced doctor, excellent medical facilities and services. Cleanliness is
+                                    very hygienic. The staff is very polite and makes you comfortable. Best nasha mukti
+                                    kendra in Gorakhpur.&rdquo;
+                                </p>
+                                <div
+                                    class="d-inline-block px-4 py-2 rounded-pill bg-nisha-green text-white fw-bold small mb-2">
+                                    Sushmita Prajapati
+                                </div>
+                                <div class="text-primary small">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                            </div>
                         </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-                    <div class="blog-item">
-                        <div class="blog-img">
-                            <img src="img/service-3.jpg" loading="lazy" fetchpriority="high" width="100%" height="auto" alt="Happy Event Group & Wedding Managment">
+
+                        <!-- Testimonial 2: Abhishek Singh -->
+                        <div class="carousel-item">
+                            <div class="testimonial-slide-card text-center">
+                                <div class="testimonial-quote-icon mb-2"><i class="bi bi-quote"></i></div>
+                                <p class="testimonial-quote-text mb-3">
+                                    &ldquo;It is a very good place to visit and very cooperative staff with the patient.
+                                    They work very hard &mdash; must visit place Prayas Nasha Mukti Kendra
+                                    Gorakhpur.&rdquo;
+                                </p>
+                                <div
+                                    class="d-inline-block px-4 py-2 rounded-pill bg-nisha-green text-white fw-bold small mb-2">
+                                    Abhishek Singh
+                                </div>
+                                <div class="text-primary small">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3: Rahul Singh -->
+                        <div class="carousel-item">
+                            <div class="testimonial-slide-card text-center">
+                                <div class="testimonial-quote-icon mb-2"><i class="bi bi-quote"></i></div>
+                                <p class="testimonial-quote-text mb-3">
+                                    &ldquo;Best facility in Gorakhpur. Staff are very polite and understanding,
+                                    facilities are great, psychologist, counselor and doctor are experienced. Best
+                                    Prayas Nasha Mukti Kendra in Gorakhpur.&rdquo;
+                                </p>
+                                <div
+                                    class="d-inline-block px-4 py-2 rounded-pill bg-nisha-green text-white fw-bold small mb-2">
+                                    Rahul Singh
+                                </div>
+                                <div class="text-primary small">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <center>
-                <div class="ml-auto">
-                    <a class="btn2" href="photo-gallery.aspx">See More</a>
+        <!-- =========================================================================
+             7. HELP & CONTACT CTA BANNER
+             ========================================================================= -->
+        <section class="section-padding bg-white">
+            <div class="container">
+                <div class="about-cta-banner text-center animate-fade-up">
+                    <div class="badge-nisha-pill white-tag mb-3">Confidential Support &amp; Guidance</div>
+                    <h2 class="display-6 fw-bold text-white mb-3">
+                        If you or someone you know needs help, contact us.
+                    </h2>
+                    <p class="text-white text-opacity-90 mx-auto mb-4" style="max-width: 650px;">
+                        Taking the first step starts with a simple conversation. Reach out to our team for guidance,
+                        information, or to visit our center.
+                    </p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a href="Contact.aspx" class="btn-nisha-accent">
+                            <i class="bi bi-telephone-heart-fill"></i>
+                            <span>Get Help</span>
+                        </a>
+                        <a href="RecoverySupport.aspx" class="btn-nisha-outline-white">
+                            <span>Recovery &amp; Support Guide</span>
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
                 </div>
-            </center>
+            </div>
+        </section>
 
-        </div>
-    </div>
-    <!-- Gallery End -->
-
-</asp:Content>
+    </asp:Content>

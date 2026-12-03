@@ -1,0 +1,116 @@
+/* ==========================================================================
+   NISHA WELFARE SOCIETY — CALM & SUBTLE SCROLL ANIMATIONS
+   Soft fade-up on sections, gentle hover effects, smooth scrolling.
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Prevent horizontal scrollbars without breaking position: sticky */
+html, body {
+  overflow-x: clip !important;
+}
+
+/* Soft Fade-Up Reveal (Calm & Trustworthy) */
+.anim-left,
+.anim-right,
+.anim-top,
+.anim-bottom,
+.anim-zoom,
+.animate-fade-up {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  will-change: opacity, transform;
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.anim-left.is-visible,
+.anim-right.is-visible,
+.anim-top.is-visible,
+.anim-bottom.is-visible,
+.anim-zoom.is-visible,
+.animate-fade-up.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Gentle Stagger Delays */
+.delay-1, .delay-50, .delay-100 { transition-delay: 0.08s; }
+.delay-2, .delay-150, .delay-200 { transition-delay: 0.16s; }
+.delay-3, .delay-250, .delay-300 { transition-delay: 0.24s; }
+.delay-4, .delay-350, .delay-400 { transition-delay: 0.32s; }
+
+/* Hero Carousel Smooth Horizontal Slide */
+#heroBannerCarousel .carousel-item {
+  transition: transform 0.75s cubic-bezier(0.25, 1, 0.5, 1) !important;
+}
+
+/* Gentle Card Hover Lift */
+.hover-lift,
+.programme-card-v2,
+.giving-tier-card,
+.testimonial-slide-card,
+.mv-petal-card,
+.process-step-card,
+.drives-pillar-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease !important;
+}
+
+.hover-lift:hover,
+.programme-card-v2:hover,
+.giving-tier-card:hover,
+.mv-petal-card:hover,
+.process-step-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 12px 28px rgba(1, 50, 87, 0.10) !important;
+}
+
+/* Subtle Image Scale on Hover */
+.img-hover-zoom {
+  overflow: hidden;
+}
+
+.img-hover-zoom img,
+.bento-item img,
+.gallery-card img {
+  transition: transform 0.45s ease !important;
+}
+
+.img-hover-zoom:hover img,
+.bento-item:hover img,
+.gallery-card:hover img {
+  transform: scale(1.04) !important;
+}
+
+/* Navbar Smooth Transitions */
+.nisha-navbar-wrapper {
+  transition: background-color 0.25s ease, box-shadow 0.25s ease, padding 0.25s ease !important;
+}
+
+.navbar .nav-link-item {
+  transition: color 0.2s ease !important;
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .anim-left,
+  .anim-right,
+  .anim-top,
+  .anim-bottom,
+  .anim-zoom,
+  .animate-fade-up {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

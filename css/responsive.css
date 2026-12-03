@@ -1,0 +1,347 @@
+/* ==========================================================================
+   NISHA WELFARE SOCIETY — RESPONSIVE STYLES
+   Breakpoints: 320px, 375px, 425px, 768px, 1024px, 1440px
+   ========================================================================== */
+
+/* Desktop Base Helpers for Responsive Images */
+.home-intro-img {
+  height: 500px;
+  object-fit: cover;
+}
+
+.about-owner-img {
+  height: 580px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* Large Tablets / Small Laptops (<= 1199.98px) */
+@media (max-width: 1199.98px) {
+  .hero-headline {
+    font-size: 3.1rem;
+  }
+
+  .gallery-bento-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .process-5-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-owner-img {
+    height: 500px;
+  }
+}
+
+/* Tablets & Collapsed Navbar (<= 991.98px) */
+@media (max-width: 991.98px) {
+  .nisha-navbar-wrapper {
+    background-color: #FFFFFF !important;
+    padding: 0.5rem 0 !important;
+    box-shadow: 0 4px 18px rgba(3, 105, 177, 0.08);
+  }
+
+  .navbar-brand-logo {
+    height: 64px;
+    max-height: 64px;
+  }
+
+  .navbar-collapse {
+    background-color: #FFFFFF;
+    border-radius: var(--radius-md);
+    padding: 1rem 0.75rem;
+    margin-top: 0.75rem;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--nisha-border);
+  }
+
+  .nav-link-item {
+    padding: 0.65rem 1rem !important;
+  }
+
+  .nav-link-item::after {
+    display: none;
+  }
+
+  .navbar-donate-btn {
+    margin-top: 0.75rem;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-cinematic {
+    padding-top: 5rem;
+    text-align: center;
+  }
+
+  .page-hero-section {
+    padding: 4.5rem 0 3.25rem;
+  }
+
+  .about-hero-cinematic {
+    min-height: 400px;
+    padding: 4rem 0 3.25rem;
+  }
+
+  .home-intro-img {
+    height: 360px;
+  }
+
+  .about-owner-img {
+    height: 440px;
+  }
+
+  .hero-subtext {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-float-card {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -20px;
+  }
+
+  .hero-main-img {
+    height: 380px;
+    margin-top: 2rem;
+  }
+
+  .impact-stat-item {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .impact-stat-item:last-child {
+    border-bottom: none;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .bento-item.featured {
+    grid-column: span 2;
+    height: 300px;
+  }
+
+  .bento-item {
+    height: 200px;
+  }
+
+  .process-5-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .amount-btn-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lightbox-nav-btn.prev {
+    left: 10px;
+  }
+
+  .lightbox-nav-btn.next {
+    right: 10px;
+  }
+}
+
+/* Mobile Landscape & Standard Phones (<= 767.98px) */
+@media (max-width: 767.98px) {
+  .hero-headline {
+    font-size: 2.25rem;
+  }
+
+  .section-title {
+    font-size: 1.85rem;
+  }
+
+  .section-padding {
+    padding: 3.5rem 0;
+  }
+
+  .page-hero-section {
+    padding: 3.5rem 0 2.75rem;
+  }
+
+  .page-hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .about-hero-cinematic {
+    min-height: 340px;
+    padding: 3.5rem 0 2.75rem;
+  }
+
+  .about-hero-cinematic h1 {
+    font-size: 2.1rem;
+  }
+
+  .home-intro-img {
+    height: 280px;
+  }
+
+  .about-owner-img {
+    height: 360px;
+  }
+
+  .process-5-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mv-petal-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .testimonial-slide-card {
+    padding: 1.75rem 1.35rem;
+  }
+
+  .nisha-form-card {
+    padding: 1.5rem;
+  }
+
+  .about-cta-banner {
+    padding: 2.25rem 1.25rem;
+    border-radius: 18px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-filters {
+    gap: 0.5rem;
+  }
+
+  .filter-btn {
+    padding: 0.45rem 0.95rem;
+    font-size: 0.85rem;
+  }
+
+  .bento-item.featured,
+  .bento-item {
+    grid-column: span 2;
+    height: 220px;
+  }
+
+  .volunteer-cta-banner {
+    padding: 3rem 1.25rem;
+  }
+
+  .donation-box {
+    padding: 1.5rem;
+  }
+
+  .nisha-footer {
+    padding: 2rem 0 1rem;
+  }
+
+  .footer-bottom-bar {
+    text-align: center;
+  }
+
+  .footer-bottom-bar .d-inline-flex {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* Small Mobile Phones (<= 480px) */
+@media (max-width: 480px) {
+  .hero-headline {
+    font-size: 1.9rem;
+  }
+
+  .hero-slide {
+    min-height: auto;
+    padding: 3.5rem 0 4rem;
+  }
+
+  .hero-slide-title {
+    font-size: 1.85rem;
+  }
+
+  .hero-main-img {
+    height: 260px;
+  }
+
+  .home-intro-img {
+    height: 240px;
+  }
+
+  .about-owner-img {
+    height: 320px;
+  }
+
+  .hero-float-card {
+    position: relative;
+    left: 0;
+    transform: none;
+    margin: 1.5rem auto 0;
+    bottom: 0;
+  }
+
+  .btn-nisha-primary,
+  .btn-nisha-accent,
+  .btn-nisha-outline,
+  .btn-nisha-outline-white {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .amount-btn-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar-brand-logo {
+    height: 54px;
+    max-height: 54px;
+  }
+
+  .nisha-navbar-wrapper .navbar-brand {
+    margin-right: 0.5rem;
+    min-width: 0;
+    max-width: calc(100% - 54px);
+  }
+
+  .nisha-navbar-wrapper .navbar-brand span.fw-bolder {
+    font-size: clamp(0.95rem, 5.2vw, 1.35rem) !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: inline-block;
+    max-width: 100%;
+  }
+
+  .nisha-navbar-wrapper .navbar-toggler {
+    flex-shrink: 0;
+    padding: 0.3rem 0.45rem;
+  }
+}
+
+/* Ultra-Small Screens (<= 340px, including 320px & below) */
+@media (max-width: 340px) {
+  .nisha-navbar-wrapper .container-fluid {
+    padding-left: 0.65rem !important;
+    padding-right: 0.65rem !important;
+  }
+
+  .nisha-navbar-wrapper .navbar-brand {
+    max-width: calc(100% - 46px);
+  }
+
+  .nisha-navbar-wrapper .navbar-brand span.fw-bolder {
+    font-size: clamp(0.85rem, 4.8vw, 1.05rem) !important;
+  }
+
+  .nisha-navbar-wrapper .navbar-toggler-icon-custom {
+    font-size: 1.45rem;
+  }
+}

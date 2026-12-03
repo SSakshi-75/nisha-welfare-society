@@ -1,256 +1,214 @@
-﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
 
 <!DOCTYPE html>
-
 <html lang="en">
-<head>
-    <meta charset="utf-8">
-    <title>Happy Event Group | Best Wedding & Event Planner in Gorakhpur</title>
-    <link rel="canonical" href="https://www.happyeventgroup.in/">
-    <meta name="theme-color" content="#c79b33">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta name="description" content="Happy Event Group is the leading Event Management Company in Gorakhpur offering Wedding Planning, Stage Shows, Live Singing, Celebrity Management, Bride & Groom Entry, DJ, Decorations and Event Services.">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nisha Welfare Society | Nasha Mukti Kendra &amp; Recovery Support</title>
 
-    <meta name="keywords"
-        content="Event Planner Gorakhpur, Wedding Planner Gorakhpur, Stage Show, Live Singing, Celebrity Management, Happy Event Group">
-    <!-- Favicon -->
-    <link href="img/favicon.ico" rel="icon">
+    <!-- Google Fonts: Manrope (Headings), Inter (Body), DM Serif Display (Editorial) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
 
-    <link rel="preload"
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        as="style"
-        onload="this.onload=null;this.rel='stylesheet'">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
 
-    <noscript>
-        <link rel="stylesheet"
-            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
-    </noscript>
+    <!-- Custom Theme CSS from css folder -->
+    <link href="css/style.css?v=20261203b" rel="stylesheet" />
+    <link href="css/animations.css" rel="stylesheet" />
+    <link href="css/responsive.css?v=20261203" rel="stylesheet" />
 
-    <!-- CSS Libraries -->
-    <link rel="preload"
-        href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
-        as="style"
-        onload="this.onload=null;this.rel='stylesheet'">
-
-    <noscript>
-        <link rel="stylesheet"
-            href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
-    </noscript>
-
-
-    <link rel="preload"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
-        as="style"
-        onload="this.onload=null;this.rel='stylesheet'">
-
-    <noscript>
-        <link rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css">
-    </noscript>
-
-    
-    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
-    <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-    <link href="lib/slick/slick.css" rel="stylesheet">
-    <link href="lib/slick/slick-theme.css" rel="stylesheet">
-
-    <!-- Template Stylesheet -->
-    <link rel="preload"
-        href="css/style.css"
-        as="style"
-        onload="this.onload=null;this.rel='stylesheet'">
-
-    <noscript>
-        <link rel="stylesheet" href="css/style.css">
-    </noscript>
-
-
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
 </head>
 <body>
     <form id="form1" runat="server">
+        <!-- Top Accessibility/Announcement Bar -->
+        <div class="top-emergency-bar d-none d-lg-block bg-nisha-green-dark text-white py-1 small">
+            <div class="container d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-3">
+                    <span><i class="bi bi-geo-alt-fill text-warning me-1"></i> Kazakpur, Rustampur, Gorakhpur - 273016</span>
+                    <span class="opacity-50">|</span>
+                    <span><i class="bi bi-telephone-fill text-warning me-1"></i> Helpline: +91-9795952203 / +91-9795952204</span>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill px-2 py-1"><i class="bi bi-shield-check me-1"></i>Nasha Mukti &amp; Recovery Support</span>
+                    <a href="Contact.aspx" class="text-warning text-decoration-none fw-semibold"><i class="bi bi-heart-fill me-1"></i>Get Help Today</a>
+                </div>
+            </div>
+        </div>
 
-        <div class="wrapper">
-            <!-- Top Bar Start -->
-            <div class="top-bar">
-                <div class="container-fluid">
-                    <div class="row align-items-center">
-                        <div class="col-lg-4 col-md-12">
-                            <div class="logo">
-                                <a id="logo_link" runat="server">
-                                    <img src="img/logo.webp"
-                                        alt="Happy Event Group"
-                                        width="500"
-                                        height="80"
-                                        loading="eager"
-                                        decoding="async"
-                                        fetchpriority="high">
-                                </a>
+        <!-- Sticky Navigation Header -->
+        <header class="nisha-navbar-wrapper">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid px-3 px-lg-5">
+                    <!-- Brand Name (Logo Removed per Request) -->
+                    <a class="navbar-brand d-flex align-items-center py-2 text-decoration-none me-lg-4" href="index.aspx">
+                        <span class="fw-bolder" style="color: #013257; font-size: clamp(1.45rem, 2.2vw, 1.95rem); letter-spacing: -0.02em; line-height: 1.1;">
+                            Nisha <span style="color: #0369B1;">Welfare Society</span>
+                        </span>
+                    </a>
+
+                    <!-- Mobile Toggler -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nishaNavbarContent" aria-controls="nishaNavbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <i class="bi bi-list navbar-toggler-icon-custom"></i>
+                    </button>
+
+                    <!-- Nav Links & CTA -->
+                    <div class="collapse navbar-collapse" id="nishaNavbarContent">
+                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center">
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-item" href="index.aspx">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-item" href="About.aspx">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-item" href="Approach.aspx">Our Approach</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-item" href="Activities.aspx">Activities</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-item" href="RecoverySupport.aspx">Recovery &amp; Support</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-item" href="Gallery.aspx">Gallery</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link nav-link-item" href="Contact.aspx">Contact Us</a>
+                            </li>
+                        </ul>
+
+                        <!-- Right CTA Button -->
+                        <div class="d-flex align-items-center">
+                            <a href="Contact.aspx" class="navbar-donate-btn text-decoration-none">
+                                <i class="bi bi-telephone-heart-fill"></i>
+                                <span>Get Help</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Main Content Area -->
+        <main id="main-content">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+
+        <!-- Premium Compact Modern Footer -->
+        <footer class="nisha-footer">
+            <div class="container">
+                <!-- Main Compact 4-Column Grid (No Logo) -->
+                <div class="row g-4">
+                    <!-- Column 1: Brand & About (No Logo) -->
+                    <div class="col-lg-4 col-md-6">
+                        <h4 class="footer-brand-name">Nisha Welfare Society</h4>
+                        <span class="footer-reg-badge">
+                            <i class="bi bi-patch-check-fill me-1"></i> Nasha Mukti Kendra &amp; Recovery Support
+                        </span>
+                        <p class="footer-desc">
+                            Working towards awareness, support and a healthier, addiction-free society.
+                        </p>
+                        <div class="footer-social-strip">
+                            <a href="https://www.facebook.com/prayasnashamuktikendra" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="Facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                            <a href="https://www.instagram.com/prayasnashamuktikendra/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="Instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                            <a href="https://www.youtube.com/@PrayasNashaMuktiKendra-lf3qz" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="YouTube" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                            <a href="https://wa.me/919795952204" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="WhatsApp Admission Support" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Quick Links -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h5 class="footer-title">Quick Links</h5>
+                        <ul class="footer-links-list">
+                            <li><a href="index.aspx"><i class="bi bi-chevron-right"></i> Home</a></li>
+                            <li><a href="About.aspx"><i class="bi bi-chevron-right"></i> About Us</a></li>
+                            <li><a href="Approach.aspx"><i class="bi bi-chevron-right"></i> Our Approach</a></li>
+                            <li><a href="Activities.aspx"><i class="bi bi-chevron-right"></i> Activities</a></li>
+                            <li><a href="RecoverySupport.aspx"><i class="bi bi-chevron-right"></i> Recovery &amp; Support</a></li>
+                            <li><a href="Gallery.aspx"><i class="bi bi-chevron-right"></i> Gallery</a></li>
+                            <li><a href="Contact.aspx"><i class="bi bi-chevron-right"></i> Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Support & Awareness -->
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <h5 class="footer-title">Support &amp; Care</h5>
+                        <ul class="footer-links-list">
+                            <li><a href="RecoverySupport.aspx#understanding"><i class="bi bi-chevron-right"></i> Understanding Addiction</a></li>
+                            <li><a href="RecoverySupport.aspx#family-support"><i class="bi bi-chevron-right"></i> Family Support</a></li>
+                            <li><a href="RecoverySupport.aspx#healthy-lifestyle"><i class="bi bi-chevron-right"></i> Healthy Lifestyle</a></li>
+                            <li><a href="index.aspx#awareness"><i class="bi bi-chevron-right"></i> Say No to Substance Abuse</a></li>
+                            <li><a href="Contact.aspx"><i class="bi bi-chevron-right"></i> Request Information</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: Contact Info -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footer-title">Contact Info</h5>
+                        <div class="footer-contact-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <div>
+                                Bagaha Baba Mandir Marg, Kazakpur, Rustampur, Gorakhpur - 273016
                             </div>
                         </div>
-                        <div class="col-lg-8 col-md-7 d-none d-lg-block">
-                            <div class="row">
-
-                                <div class="col-6">
-                                    <div class="top-bar-item">
-                                        <div class="top-bar-icon">
-                                            <i class="flaticon-call"></i>
-                                        </div>
-                                        <div class="top-bar-text">
-                                            <h3>Call Us</h3>
-                                            <p>9889999285</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-6">
-                                    <div class="top-bar-item">
-                                        <div class="top-bar-icon">
-                                            <i class="flaticon-send-mail"></i>
-                                        </div>
-                                        <div class="top-bar-text">
-                                            <h3>Email Us</h3>
-                                            <p>happyeventgroup1998@gmail.com</p>
-                                        </div>
-                                    </div>
-                                </div>
+                        <div class="footer-contact-item">
+                            <i class="bi bi-telephone-fill"></i>
+                            <div>
+                                +91-9795952203 / +91-9795952204
+                            </div>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="bi bi-envelope-fill"></i>
+                            <div>
+                                <a href="mailto:prayasnashamuktikendra@gmail.com" class="text-decoration-none" style="color: #ffffff;">prayasnashamuktikendra@gmail.com</a>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-            <!-- Top Bar End -->
 
-            <!-- Nav Bar Start -->
-            <div class="nav-bar">
-                <div class="container-fluid">
-                    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
-                        <a href="#" class="navbar-brand">MENU</a>
-                        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-                            <span class="navbar-toggler-icon"></span>
-                        </button>
-
-                        <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
-                            <div class="navbar-nav mr-auto">
-                                <a id="home_link" runat="server" class="nav-item nav-link">Home</a>
-                                <a id="about_link" runat="server" class="nav-item nav-link">About</a>
-                                <a id="service_link" runat="server" class="nav-item nav-link">Service</a>
-                                <a id="gallery_link" runat="server" class="nav-item nav-link">Gallery</a>
-                                <a id="contact_link" runat="server" class="nav-item nav-link">Contact</a>
-                            </div>
-                            <div class="ml-auto">
-                                <a class="btn" href="tel:9889999285">Call Now</a>
-                            </div>
+                <!-- Bottom Copyright & Legal -->
+                <div class="footer-bottom-bar">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+                            &copy; 2026 <strong>Nisha Welfare Society</strong>. All Rights Reserved.
                         </div>
-                    </nav>
+                        <div class="col-md-6 text-center text-md-end" style="font-size: 1.08rem;">
+                            Designed by <a href="https://digitalbull.in" target="_blank" rel="noopener noreferrer" class="fw-bold text-white text-decoration-none">Digital Bull</a>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <!-- Nav Bar End -->
+        </footer>
 
-            <div>
-                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
-                </asp:ContentPlaceHolder>
-            </div>
-
+        <!-- Floating WhatsApp & Contact Buttons -->
+        <div class="nisha-float-actions" aria-label="Quick Contact Actions">
+            <a href="https://wa.me/919795952204" target="_blank" rel="noopener noreferrer" class="nisha-float-btn nisha-float-wa" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="tel:+919795952203" class="nisha-float-btn nisha-float-call" title="Call +91-9795952203" aria-label="Call +91-9795952203">
+                <i class="bi bi-telephone-fill"></i>
+            </a>
         </div>
     </form>
 
-    <!-- Footer Start -->
-    <div class="footer wow fadeIn" data-wow-delay="0.3s">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-lg-3">
-                    <div class="footer-contact">
-                        <h2>Office Contact</h2>
-                        <p><i class="fa fa-map-marker-alt"></i>Azad Chowk, Chilmapur, Rustampur, Gorakhpur, 273001</p>
-                        <p><i class="fa fa-phone-alt"></i>098899 99285</p>
-                        <%--<p><i class="fa fa-envelope"></i>happyeventgroup1998@gmail.com</p>--%>
-                        <div class="footer-social">
-                            <a href="https://www.facebook.com/happyeventgroupgkp1"><i class="fab fa-facebook-f"></i></a>
-                            <a href="https://www.youtube.com/@happyeventsgroupandwedding8567"><i class="fab fa-youtube"></i></a>
-                            <a href="https://www.instagram.com/happyeventgroupgkp/"><i class="fab fa-instagram"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="footer-link">
-                        <h2>Service</h2>
-                        <a>Stage Show</a>
-                        <a>Live Singing</a>
-                        <a>Groom Entry</a>
-                        <a>Bride Entry</a>
-                        <a>Jaiamal theme</a>
-                        <a>Celibraty Artist Managment</a>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="footer-link">
-                        <h2>Service</h2>
-                        <a>Sangeet Night</a>
-                        <a>Halidi Carnival</a>
-                        <a>Musical Phrera</a>
-                        <a>Rock Band</a>
-                        <a>Western dance group</a>
-                        
-                        <%--<a id="home2_link" runat="server">Home</a>
-                        <a id="about2_link" runat="server">About Us</a>
-                        <a id="contact2_link" runat="server">Contact Us</a>
-                        <a id="service2_link" runat="server">Service</a>
-                        <a id="gallery2_link" runat="server">Gallery</a>--%>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="newsletter">
-                        <h2>About us</h2>
-                        <p>
-                            Happy Event Group is a trusted and professional Event Management Company in Gorakhpur, dedicated to creating unforgettable celebrations with creativity, perfection, and passion.
-                        </p>
+    <!-- Bootstrap 5.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="container footer-menu">
-            <div class="f-menu">
-                <a id="term_link" runat="server">Terms of use</a>
-                <a id="privacy_link" runat="server">Privacy policy</a>
+    <!-- Custom Scripts -->
+    <script src="Scripts/main.js"></script>
+    <script src="Scripts/forms.js"></script>
+    <script src="Scripts/gallery.js"></script>
 
-            </div>
-        </div>
-        <div class="container copyright">
-            <div class="row">
-                <div class="col-md-6">
-                    <p>&copy; <a href="#">Happy Event Group</a>, All Right Reserved.</p>
-                </div>
-                <div class="col-md-6">
-                    <p>Designed By <a href="https://digitalbull.in">DigitalBull</a></p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Footer End -->
-
-    <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
-
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js" defer></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js" defer></script>
-    <script src="lib/easing/easing.min.js" defer></script>
-    <script src="lib/wow/wow.min.js" defer></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js" defer></script>
-    <script src="lib/isotope/isotope.pkgd.min.js" defer></script>
-    <script src="lib/lightbox/js/lightbox.min.js" defer></script>
-    <script src="lib/waypoints/waypoints.min.js" defer></script>
-    <script src="lib/counterup/counterup.min.js" defer></script>
-    <script src="lib/slick/slick.min.js" defer></script>
-
-    <!-- Template Javascript -->
-    <script src="js/main.js" defer></script>
-
+    <asp:ContentPlaceHolder ID="ScriptsPlaceHolder" runat="server">
+    </asp:ContentPlaceHolder>
 </body>
 </html>
