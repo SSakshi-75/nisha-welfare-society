@@ -1,6 +1,10 @@
+.vs/
 bin/
 obj/
-.vs/
+Debug/
+Release/
 *.user
+*.userosscache
 *.suo
+*.pdb
 packages/
