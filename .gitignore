@@ -8,3 +8,5 @@ Release/
 *.suo
 *.pdb
 packages/
+
+Web.config
